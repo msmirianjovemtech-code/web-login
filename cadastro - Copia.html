@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="Cadastro.css">
+    <title>cadastro</title>
+</head>
+     <body>
+    
+        <main>
+             <div class="cadastro">
+    <H1>Cadastro</H1>
+    <form action="" id="formcadastro">
+        <label for="Nome">Nome</label>
+        <input type="text" name="Nome" id="nome">
+        <label for="email">E-mail</label>
+        <input type="email" id="email">
+        <label for="datanasc" >Data de Nascimento</label>
+        <input type="date" id="datanasc">
+        <label for="nivel">Escolaridade</label>
+        <select name="" id="escolaridade">
+            <option value="Ensino Medio">Ensino Medio</option>
+            <option value="Graduação">Graduação</option>
+            <option value="Pós Graduação">Pós Graduação</option>
+            <option value="Mestrado">Mestrado</option>
+
+        </select>
+        <label for="genero">Gênero</label>
+        <input type="radio" name="genero" id="Masculino" value="Masculino">Masculino
+        <input type="radio" name="genero" id="Feminino" value="Feminino">Feminino
+        <label for="Linguagens">Linguagens de Programação</label>
+        <input type="checkbox"name="Habilidade"id="Python" value="Python">Python
+        <input type="checkbox"name="Habilidade"id="C#" value="C#">C#
+        <input type="checkbox"name="Habilidade"id="Java" value="Java">Java
+        <input type="checkbox"name="Habilidade"id="Javascrispt" value="Javascrispt">Javascrispt
+        <input type="checkbox"name="Habilidade"id="php" value="php">Php
+        <button type="submit" id="btncadastro"onclick="salvarcadastro(event)">Cadastrar</button>
+
+
+
+    
+    </form>
+
+</div>
+</main>
+<script src="main.js"></script>
+
+</body>
+</html>
